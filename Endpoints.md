@@ -23,6 +23,8 @@
 ]
 ```
 
+## Cupons de desconto
+
 ### Obter informações de um único produto
 
 **GET /products/{id}**
@@ -36,5 +38,46 @@
 }
 ```
 
-## Cupons de desconto
+### Obter cupons de desconto
 
+**GET /vouchers**
+
+```json
+[
+    {
+        "id": 1,
+        "type": "shipping",
+        "code": "#FRETEGRATIS",
+        "amount": 0,
+        "available": true
+    },
+    {
+        "id": 2,
+        "type": "percentual",
+        "code": "#30OFF",
+        "amount": 30,
+        "available": false
+    },
+    {
+        "id": 3,
+        "type": "fixed",
+        "code": "#10REAIS",
+        "amount": 10,
+        "available": true
+    }
+]
+```
+
+### Obter cupons de desconto
+
+**GET /vouchers/{id}**
+
+```json
+{
+    "id": 1,
+    "type": "shipping",
+    "code": "#FRETEGRATIS",
+    "amount": 0,
+    "available": true
+}
+```
