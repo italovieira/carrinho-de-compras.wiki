@@ -1,10 +1,10 @@
 # API
 
-## Endpoints finalizados
+## Produtos
 
-### Obter produtos disponíveis
+### Obter todos os produtos disponíveis
 
-GET /products
+**GET /products**
 
 ```json
 [
@@ -22,4 +22,19 @@ GET /products
     }
 ]
 ```
+
+### Obter informações de um único produto
+
+**GET /products/{id}**
+
+```json
+{
+    "id": 1,
+    "name": "Apple",
+    "price": 10.3,
+    "available": 10
+}
+```
+
+## Cupons de desconto
 
