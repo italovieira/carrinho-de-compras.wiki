@@ -1,5 +1,3 @@
-# Estórias de Usuário
-
 ### AUTENTICAÇÃO
 
 Narrativa:
