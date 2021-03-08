@@ -23,6 +23,10 @@
 ]
 ```
 
+### Obter todos os produtos ordenados por um critério
+
+**GET /products?sort={criterion}**
+
 ### Registrar produto
 **POST /products**
 
