@@ -23,6 +23,10 @@
 ]
 ```
 
+### Registrar produto
+**POST /products**
+
+
 ## Cupons de desconto
 
 ### Obter informações de um único produto
@@ -68,7 +72,7 @@
 ]
 ```
 
-### Obter cupons de desconto
+### Obter informações de um único cupom de desconto
 
 **GET /vouchers/{id}**
 
@@ -81,3 +85,16 @@
     "available": true
 }
 ```
+
+### Registrar cupom de desconto
+
+**POST /vouchers**
+
+## Compra
+### Processar compra
+**POST /checkout**
+
+## Autenticação
+
+### Criar sessão de login do usuário
+**POST /login**
