@@ -183,7 +183,7 @@ Exclui as informações daquele voucher, identificado pela sua ID
 **POST /users/{id}/orders**
 ```json
    {
-      "products": [{ product_id": "sdfaWaz12z1o", "amount": 5 }, {"product_id": "sdfaWaz12z1o", "amount": 9 }],
+      "products": [{ "product_id": "sdfaWaz12z1o", "amount": 5 }, {"product_id": "sdfaWaz12z1o", "amount": 9 }],
       "voucher_id": "sdfaSsI85z1o",
       "date": '21/03/2021'
    }
