@@ -95,7 +95,7 @@ Exclui as informações daquele produto, identificado pela sua ID
 ]
 ```
 
-### Obter informações de um único cupom de desconto
+## Obter informações de um único cupom de desconto
 
 **GET /vouchers/{id}**
 
@@ -131,6 +131,7 @@ Exclui as informações daquele produto, identificado pela sua ID
     "amount": 20,
     "available": false
 }
+```
 
 ## Excluir informações de um cupom de desconto
 
