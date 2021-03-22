@@ -63,7 +63,7 @@
 
 **DELETE /products/{id}**
 
-#Exclui as informações daquele produto, identificado pela sua ID
+Exclui as informações daquele produto, identificado pela sua ID
 
 ## Cupons de desconto
 
@@ -133,7 +133,7 @@
 
 **DELETE /vouchers/{id}**
 
-#Exclui as informações daquele voucher, identificado pela sua ID
+Exclui as informações daquele voucher, identificado pela sua ID
 
 ## Compra
 ### Processar compra
