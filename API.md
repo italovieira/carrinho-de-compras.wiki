@@ -6,6 +6,8 @@
 
 **GET /products**
 
+RESPONSE
+
 ```json
 [
     {
@@ -28,6 +30,8 @@
 ### Registrar produto
 **POST /products**
 
+REQUEST
+
 ```json
 [
     {
@@ -41,6 +45,8 @@
 
 **GET /products/{id}**
 
+RESPONSE
+
 ```json
 {
     "name": "Apple",
@@ -51,6 +57,8 @@
 ### Atualizar informações de um produto
 
 **PUT /products/{id}**
+
+REQUEST
 
 ```json
 {
@@ -71,6 +79,8 @@ Exclui as informações daquele produto, identificado pela sua ID
 ### Obter cupons de desconto
 
 **GET /vouchers**
+
+RESPONSE
 
 ```json
 [
@@ -99,6 +109,8 @@ Exclui as informações daquele produto, identificado pela sua ID
 
 **GET /vouchers/{id}**
 
+RESPONSE
+
 ```json
 {
     "type": "shipping",
@@ -112,6 +124,8 @@ Exclui as informações daquele produto, identificado pela sua ID
 
 **POST /vouchers**
 
+REQUEST
+
 ```json
 {
     "type": "shipping",
@@ -123,6 +137,8 @@ Exclui as informações daquele produto, identificado pela sua ID
 ### Atualizar informações de um cupom de desconto
 
 **PUT /vouchers/{id}**
+
+REQUEST
 
 ```json
 {
@@ -150,6 +166,8 @@ Exclui as informações daquele voucher, identificado pela sua ID
 ### Registrar um usuário
 **POST /users**
 
+REQUEST
+
 ```json
   {
       "name": "usuario",
@@ -159,6 +177,8 @@ Exclui as informações daquele voucher, identificado pela sua ID
 ```
 ### Obter Informações de um usuário
 **GET /users/{id}**
+
+RESPONSE
 
 ```json
 {
@@ -170,6 +190,8 @@ Exclui as informações daquele voucher, identificado pela sua ID
 
 ### Registrar um pedido de um usuário
 
+REQUEST
+
 **POST /users/{id}/orders**
 ```json
    {
@@ -180,7 +202,10 @@ Exclui as informações daquele voucher, identificado pela sua ID
 ```
 ### Obter Informações de um pedido
 
-**POST /users/{id}/orders**
+**GET /users/{id}/orders**
+
+RESPONSE
+
 ```json
    {
       "products": [{ "product_id": "sdfaWaz12z1o", "amount": 5 }, {"product_id": "sdfaWaz12z1o", "amount": 9 }],
