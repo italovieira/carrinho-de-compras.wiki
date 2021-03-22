@@ -95,7 +95,7 @@ Exclui as informações daquele produto, identificado pela sua ID
 ]
 ```
 
-## Obter informações de um único cupom de desconto
+### Obter informações de um único cupom de desconto
 
 **GET /vouchers/{id}**
 
@@ -133,7 +133,7 @@ Exclui as informações daquele produto, identificado pela sua ID
 }
 ```
 
-## Excluir informações de um cupom de desconto
+### Excluir informações de um cupom de desconto
 
 **DELETE /vouchers/{id}**
 
@@ -147,7 +147,7 @@ Exclui as informações daquele voucher, identificado pela sua ID
 
 ### Criar sessão de login do usuário
 
-## Registrar um usuário
+### Registrar um usuário
 **POST /users**
 
 ```json
@@ -157,7 +157,7 @@ Exclui as informações daquele voucher, identificado pela sua ID
     "senha": "123456789",
 }
 ```
-## Obter Informações de um usuário
+### Obter Informações de um usuário
 **GET /users/{id}**
 
 ```json
