@@ -51,6 +51,7 @@
 ### Atualizar informações de um produto
 
 **PUT /products/{id}**
+
 ```json
 {
     "name": "NewApple",
@@ -110,6 +111,7 @@ Exclui as informações daquele produto, identificado pela sua ID
 ### Registrar cupom de desconto
 
 **POST /vouchers**
+
 ```json
 {
     "type": "shipping",
@@ -121,6 +123,7 @@ Exclui as informações daquele produto, identificado pela sua ID
 ### Atualizar informações de um cupom de desconto
 
 **PUT /vouchers/{id}**
+
 ```json
 {
     "type": "shipping",
@@ -145,6 +148,7 @@ Exclui as informações daquele voucher, identificado pela sua ID
 
 ## Registrar um usuário
 **POST /users**
+
 ```json
 {
     "name": "usuario",
@@ -154,6 +158,7 @@ Exclui as informações daquele voucher, identificado pela sua ID
 ```
 ## Obter Informações de um usuário
 **GET /users/{id}**
+
 ```json
 {
     "name": "usuario",
