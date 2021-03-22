@@ -9,13 +9,11 @@
 ```json
 [
     {
-        "id": 1,
         "name": "Apple",
         "price": 10.3,
         "available": 10
     },
     {
-        "id": 2,
         "name": "Banana",
         "price": 5.3,
         "available": 3
@@ -30,21 +28,35 @@
 ### Registrar produto
 **POST /products**
 
-
-## Cupons de desconto
-
+```json
+[
+    {
+        "name": "PineApple",
+        "price": 4.3,
+        "available": 5
+    }
+]
+```
 ### Obter informações de um único produto
 
 **GET /products/{id}**
 
 ```json
 {
-    "id": 1,
     "name": "Apple",
     "price": 10.3,
     "available": 10
 }
 ```
+### Atualizar informações de um produto
+
+**PUT /products/{id}**
+
+### Excluir um produto
+
+**DELETE /products/{id}**
+
+## Cupons de desconto
 
 ### Obter cupons de desconto
 
@@ -53,21 +65,18 @@
 ```json
 [
     {
-        "id": 1,
         "type": "shipping",
         "code": "#FRETEGRATIS",
         "amount": 0,
         "available": true
     },
     {
-        "id": 2,
         "type": "percentual",
         "code": "#30OFF",
         "amount": 30,
         "available": false
     },
     {
-        "id": 3,
         "type": "fixed",
         "code": "#10REAIS",
         "amount": 10,
@@ -82,7 +91,6 @@
 
 ```json
 {
-    "id": 1,
     "type": "shipping",
     "code": "#FRETEGRATIS",
     "amount": 0,
@@ -93,6 +101,21 @@
 ### Registrar cupom de desconto
 
 **POST /vouchers**
+```json
+{
+    "type": "shipping",
+    "code": "#FRETESOHOJEGRATIS",
+    "amount": 20,
+    "available": true
+}
+```
+### Atualizar informações de um cupom de desconto
+
+**PUT /vouchers/{id}**
+
+## Excluir informações de um cupom de desconto
+
+**DELETE /vouchers/{id}**
 
 ## Compra
 ### Processar compra
@@ -101,4 +124,21 @@
 ## Autenticação
 
 ### Criar sessão de login do usuário
-**POST /login**
+
+## Registrar um usuário
+**POST /users**
+```json
+{
+    "name": "usuario",
+    "email": "usuario@user.com.br",
+    "senha": "123456789",
+}
+```
+## Obter Informações de um usuário
+**GET /users/{id}**
+```json
+{
+    "name": "usuario",
+    "email": "usuario@user.com.br",
+}
+```
