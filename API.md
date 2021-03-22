@@ -173,9 +173,9 @@ Exclui as informações daquele voucher, identificado pela sua ID
 **POST /users/{id}/orders**
 ```json
    {
-      'products': [{ 'product_id': id_product, 'amount': 5 }, {'product_id': id_product, 'amount': 9 }],
-      'voucher_id': id_voucher,
-      'date': '21/03/2021'
+      "products": [{ "product_id": id_product, "amount": 5 }, {"product_id": id_product, "amount": 9 }],
+      "voucher_id": id_voucher,
+      "date": "21/03/2021"
    }
 ```
 ### Obter Informações de um pedido
@@ -183,8 +183,8 @@ Exclui as informações daquele voucher, identificado pela sua ID
 **POST /users/{id}/orders**
 ```json
    {
-      'products': [{ 'product_id': id_product, 'amount': 5 }, {'product_id': id_product, 'amount': 9 }],
-      'voucher_id': id_voucher,
-      'date': '21/03/2021'
+      "products": [{ product_id": id_product, "amount": 5 }, {"product_id": id_product, "amount": 9 }],
+      "voucher_id": id_voucher,
+      "date": '21/03/2021'
    }
 ```
