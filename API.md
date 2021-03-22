@@ -151,11 +151,11 @@ Exclui as informações daquele voucher, identificado pela sua ID
 **POST /users**
 
 ```json
-{
-    "name": "usuario",
-    "email": "usuario@user.com.br",
-    "senha": "123456789",
-}
+  {
+      "name": "usuario",
+      "email": "usuario@user.com.br",
+      "senha": "123456789",
+   }
 ```
 ### Obter Informações de um usuário
 **GET /users/{id}**
@@ -165,4 +165,26 @@ Exclui as informações daquele voucher, identificado pela sua ID
     "name": "usuario",
     "email": "usuario@user.com.br",
 }
+```
+## Pedido
+
+### Registrar um pedido de um usuário
+
+**POST /users/{id}/orders**
+```json
+   {
+      'products': [{ 'product_id': id_product, 'amount': 5 }, {'product_id': id_product, 'amount': 9 }],
+      'voucher_id': id_voucher,
+      'date': '21/03/2021'
+   }
+```
+### Obter Informações de um pedido
+
+**POST /users/{id}/orders**
+```json
+   {
+      'products': [{ 'product_id': id_product, 'amount': 5 }, {'product_id': id_product, 'amount': 9 }],
+      'voucher_id': id_voucher,
+      'date': '21/03/2021'
+   }
 ```
