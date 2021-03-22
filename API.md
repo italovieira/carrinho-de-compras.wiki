@@ -51,10 +51,18 @@
 ### Atualizar informações de um produto
 
 **PUT /products/{id}**
+```json
+{
+    "name": "NewApple",
+    "price": 10.3,
+    "available": 5
+}
+```
 
 ### Excluir um produto
 
 **DELETE /products/{id}**
+Exclui as informações daquele produto, identificado pela sua ID
 
 ## Cupons de desconto
 
@@ -112,10 +120,18 @@
 ### Atualizar informações de um cupom de desconto
 
 **PUT /vouchers/{id}**
+```json
+{
+    "type": "shipping",
+    "code": "#FRETESOHOJEGRATIS",
+    "amount": 20,
+    "available": false
+}
 
 ## Excluir informações de um cupom de desconto
 
 **DELETE /vouchers/{id}**
+Exclui as informações daquele voucher, identificado pela sua ID
 
 ## Compra
 ### Processar compra
