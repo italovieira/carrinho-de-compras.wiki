@@ -157,7 +157,28 @@ Exclui as informações daquele voucher, identificado pela sua ID
 
 ## Compra
 ### Processar compra
+
 **POST /checkout**
+
+REQUEST
+
+```json
+{
+    "order_id": "9b5a783f1f78"
+}
+```
+
+RESPONSE
+
+```json
+{
+    "subtotal": 234.00,
+    "shipping": 10.00,
+    "discount": 1.00,
+    "total": 243.00
+}
+```
+
 
 ## Autenticação
 
