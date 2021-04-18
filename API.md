@@ -196,7 +196,7 @@ RESPONSE
 ```json
 {
     "name": "usuario",
-    "email": "usuario@user.com.br",
+    "email": "usuario@user.com.br"
 }
 ```
 ## Pedido
